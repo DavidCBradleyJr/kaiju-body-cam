@@ -1,0 +1,24 @@
+{
+  "name": "kaiju-body-cam",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup-assets.mjs",
+    "predev": "node scripts/setup-assets.mjs",
+    "prebuild": "node scripts/setup-assets.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.5.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

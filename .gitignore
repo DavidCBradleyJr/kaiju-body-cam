@@ -1,0 +1,8 @@
+node_modules
+dist
+.vite
+# fetched by scripts/setup-assets.mjs
+public/mediapipe
+*.log
+.env*
+.DS_Store
